@@ -1,0 +1,91 @@
+{
+  "contexte": "Atelier Boréal - Recette locale",
+  "perimetre": "127.0.0.1/32",
+  "protocole": "TCP",
+  "timeout_s": 0.5,
+  "essais_par_port": 1,
+  "resultats_par_cle_str": {
+    "127.0.0.1:8000": {
+      "hote": "127.0.0.1",
+      "port": 8000,
+      "etat": "ouvert",
+      "service_suppose": "http-alt / recette-1 (Atelier Boréal)",
+      "latence_ms": 8.42,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    "127.0.0.1:8001": {
+      "hote": "127.0.0.1",
+      "port": 8001,
+      "etat": "ouvert",
+      "service_suppose": "recette-2 (Atelier Boréal)",
+      "latence_ms": 0.23,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    "127.0.0.1:8002": {
+      "hote": "127.0.0.1",
+      "port": 8002,
+      "etat": "ouvert",
+      "service_suppose": "recette-3 (Atelier Boréal)",
+      "latence_ms": 0.24,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    "127.0.0.1:8003": {
+      "hote": "127.0.0.1",
+      "port": 8003,
+      "etat": "indetermine",
+      "service_suppose": "inconnu",
+      "latence_ms": 511.34,
+      "detail": "Délai expiré (0.5s) — impossible de distinguer fermé, filtré ou panne"
+    },
+    "127.0.0.1:8099": {
+      "hote": "127.0.0.1",
+      "port": 8099,
+      "etat": "indetermine",
+      "service_suppose": "inconnu",
+      "latence_ms": 507.13,
+      "detail": "Délai expiré (0.5s) — impossible de distinguer fermé, filtré ou panne"
+    }
+  },
+  "resultats": [
+    {
+      "hote": "127.0.0.1",
+      "port": 8000,
+      "etat": "ouvert",
+      "service_suppose": "http-alt / recette-1 (Atelier Boréal)",
+      "latence_ms": 8.42,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    {
+      "hote": "127.0.0.1",
+      "port": 8001,
+      "etat": "ouvert",
+      "service_suppose": "recette-2 (Atelier Boréal)",
+      "latence_ms": 0.23,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    {
+      "hote": "127.0.0.1",
+      "port": 8002,
+      "etat": "ouvert",
+      "service_suppose": "recette-3 (Atelier Boréal)",
+      "latence_ms": 0.24,
+      "detail": "Connexion TCP établie (SYN -> SYN-ACK -> ACK)"
+    },
+    {
+      "hote": "127.0.0.1",
+      "port": 8003,
+      "etat": "indetermine",
+      "service_suppose": "inconnu",
+      "latence_ms": 511.34,
+      "detail": "Délai expiré (0.5s) — impossible de distinguer fermé, filtré ou panne"
+    },
+    {
+      "hote": "127.0.0.1",
+      "port": 8099,
+      "etat": "indetermine",
+      "service_suppose": "inconnu",
+      "latence_ms": 507.13,
+      "detail": "Délai expiré (0.5s) — impossible de distinguer fermé, filtré ou panne"
+    }
+  ]
+}

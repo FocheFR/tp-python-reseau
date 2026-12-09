@@ -1,0 +1,14 @@
+{
+  "tp": "TP1 - Scan de ports et découverte locale",
+  "note_contexte": "Auto-contrôle local recréé (script check_tp1.py absent du kit fourni).",
+  "acquis": [
+    "Fichier scan.py présent",
+    "Validation IPv4 / périmètre 127.0.0.1 avec ipaddress",
+    "Point d'entrée protégé (if __name__ == '__main__')",
+    "Détection port ouvert (127.0.0.1:8000)",
+    "Détection port fermé (127.0.0.1:8099)",
+    "Blocage strict d'une cible hors 127.0.0.1",
+    "Export JSON valide (résultats_scan.json)"
+  ],
+  "a_retravailler": []
+}
